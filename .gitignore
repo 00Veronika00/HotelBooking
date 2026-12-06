@@ -1,0 +1,13 @@
+# Результаты сборки
+bin/
+obj/
+
+# Файлы Visual Studio / VS Code
+.vs/
+.vscode/
+*.user
+
+# Данные программы (создаются при запуске)
+hotel_data.json
+hotel_data.json.tmp
+hotel_data.json.broken
