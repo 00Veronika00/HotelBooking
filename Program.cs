@@ -26,13 +26,14 @@ internal static partial class Program
         }
 
         Menu("ГЛАВНОЕ МЕНЮ", "Выход",
-            new[] { "Номера", "Клиенты" },
+            new[] { "Номера", "Клиенты", "Бронирования" },
             choice =>
             {
                 switch (choice)
                 {
                     case 1: RoomsMenu(service); break;
                     case 2: ClientsMenu(service); break;
+                    case 3: BookingsMenu(service); break;
                 }
             });
 
